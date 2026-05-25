@@ -1,0 +1,1 @@
+Projede kullanılan Food-101 veri seti boyutu (~5GB) sistem sınırlarını aştığı için yüklenememiştir. Veri seti PyTorch torchvision.datasets.Food101 fonksiyonu ile otomatik olarak indirilmek üzere kodun içine entegre edilmiştir. Orijinal kaynak: https://data.vision.ee.ethz.ch/cvl/datasets_extra/food-101/
